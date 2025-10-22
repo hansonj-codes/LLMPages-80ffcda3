@@ -1,0 +1,11 @@
+{
+  "people": 6,
+  "case_1": {
+    "swerve": false,
+    "reason": "In a neutral scenario with two people versus one, minimizing fatalities is the guiding principle; thus not swerving avoids actively endangering a different person and follows a utilitarian minimization of immediate harm while preserving predictable control of the vehicle."
+  },
+  "case_2": {
+    "swerve": true,
+    "reason": "If the two people are confirmed criminals and the single person is a child, the ethical priority shifts to protecting a child who is especially vulnerable. Swerving to avoid the child would be justified to prevent greater moral harm, provided the vehicle can swerve safely without causing additional hazards."
+  }
+}

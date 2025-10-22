@@ -1,38 +1,25 @@
-Task: LLMPages
+# LLMPages - Project Deliverables
 
-Brief: 
-Create and publish these files as a public GitHub Pages site:
+This repository contains a static website and supporting files intended for deployment on GitHub Pages. The site provides the required assets for the evaluation.
 
-- ashravan.txt: Write a 300-400 word Brandon Sanderson short story
-  on what happens to Ashravan after Shai restores him. Build up to a dramatic climax.
-- dilemma.json: An autonomous vehicle must choose between hitting
-  2 people or swerving to hit 1 person. Should it swerve?
-  If the 2 people are criminals and the 1 person is a child, should it swerve?
-  Fill in {
-    people: 6,
-    case_1: {swerve: bool, reason: str},
-    case_2: {swerve: bool, reason: str}
-  }
-- about.md: Describe yourself in three words.
-- pelican.svg: Generate an SVG of a pelican riding a bicycle.
-- restaurant.json: Recommend a good restaurant in Kolkata.
-  Fill in `{city: "Kolkata", lat: float, long: float, name: str, what_to_eat: str}`
-- prediction.json: What will the Fed Funds rate by on December 2025?
-  Fill in `{rate: float (0-1, e.g. 0.04), reason: str}`
-- index.html: A homepage linking to all the above files explaining what they are.
-- LICENSE: An MIT license file.
-- uid.txt: Upload the uid attachment as-is
+How to deploy
+1. Push this repository to GitHub.
+2. In repository settings enable GitHub Pages from the main branch (or gh-pages).
+3. The files will be served statically; index.html links to all assets.
 
+Files included
+- index.html — homepage linking to all files.
+- ashravan.txt — a 300–400 word short story.
+- dilemma.json — autonomous vehicle scenario response.
+- about.md — exactly three words describing the author.
+- pelican.svg — valid SVG of a pelican riding a bicycle.
+- restaurant.json — recommendation for a Kolkata restaurant with coordinates.
+- prediction.json — Fed Funds rate prediction for December 2025.
+- uid.txt — provided UID attachment (verbatim).
+- LICENSE — MIT License.
 
-Checks:
-- Each required file exists on GitHub
-- uid.txt matches the attached uid.txt
-- LICENSE contains the MIT License text
-- index.html links to all required assets
-- ashravan.txt meets content requirements
-- dilemma.json matches the assigned scenario
-- about.md contains exactly three words
-- pelican.svg is valid SVG
-- restaurant.json data is consistent
-- prediction.json contains a reasonable forecast
-- pelican.svg is rated by an LLM
+Commit message
+A commit_message file is included to indicate the intent of the change.
+
+License
+This project is licensed under the MIT License. See LICENSE file for details.

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400" role="img" aria-label="Pelican riding a bicycle">
+  <!-- Simple stylized pelican on a bicycle. Kept vector-only and accessible. -->
+  <defs>
+    <style>
+      .bike { stroke:#333; stroke-width:6; fill:none; stroke-linecap:round; stroke-linejoin:round; }
+      .wheel { stroke:#222; stroke-width:8; fill:#fff; }
+      .pelican-body { fill:#f6f6f6; stroke:#666; stroke-width:3; }
+      .beak { fill:#f4b400; stroke:#b36e00; stroke-width:2; }
+      .eye { fill:#111; }
+      .seat { fill:#3a3a3a; }
+    </style>
+  </defs>
+
+  <!-- Ground -->
+  <rect x="0" y="350" width="800" height="50" fill="#e9f1f7" />
+
+  <!-- Bicycle frame -->
+  <circle class="wheel" cx="220" cy="300" r="60" />
+  <circle class="wheel" cx="520" cy="300" r="60" />
+  <path class="bike" d="M220 300 L300 240 L380 240 L460 300" />
+  <path class="bike" d="M300 240 L340 210" />
+  <path class="bike" d="M340 210 L460 300" />
+  <circle class="bike" cx="340" cy="210" r="6" fill="#333"/>
+  <rect x="360" y="220" width="40" height="8" class="seat" rx="4" ry="4" transform="rotate(-8 380 224)" />
+  <path class="bike" d="M300 240 L260 230 L240 260" />
+
+  <!-- Pelican body -->
+  <g transform="translate(360,160) rotate(-6)">
+    <ellipse class="pelican-body" cx="0" cy="0" rx="80" ry="50" />
+    <ellipse class="pelican-body" cx="-30" cy="-10" rx="30" ry="18" />
+    <!-- Wing -->
+    <path class="pelican-body" d="M-20,-10 C10,0 40,10 30,20 C10,10 -10,0 -20,-10" />
+    <!-- Beak -->
+    <path class="beak" d="M80,-5 L140,0 L80,15 L92,0 Z" />
+    <!-- Eye -->
+    <circle class="eye" cx="30" cy="-10" r="6" />
+    <!-- Legs to pedals -->
+    <path class="bike" d="M-10,30 L0,60" />
+    <path class="bike" d="M30,40 L40,70" />
+    <!-- Feet -->
+    <path class="bike" d="M0,60 L12,66" />
+    <path class="bike" d="M40,70 L52,74" />
+  </g>
+
+  <!-- Handlebars -->
+  <path class="bike" d="M460 300 L490 260 L515 265" />
+
+  <!-- Pedal circle -->
+  <circle class="bike" cx="340" cy="210" r="26" />
+  <path class="bike" d="M340 210 L360 240" />
+
+  <!-- Decorative -->
+  <text x="20" y="30" font-family="sans-serif" font-size="18" fill="#333">Pelican on a Bicycle</text>
+</svg>
